@@ -1,0 +1,6 @@
+{
+  "name": "엄마, 제가 도와줄게요! (Mom, I'll help you!)",
+  "description": "AI-powered refrigerator ingredient analysis and recipe recommendation service.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
